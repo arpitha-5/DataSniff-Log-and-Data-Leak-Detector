@@ -1,0 +1,5 @@
+
+{
+  "name": "DataSniff – Log and Data Leak Detector",
+  "description": "An interactive web application to detect sensitive data leaks in logs using regex, entropy analysis, and pattern matching. Features a dashboard, visualizations, and AI-powered summaries of findings."
+}
